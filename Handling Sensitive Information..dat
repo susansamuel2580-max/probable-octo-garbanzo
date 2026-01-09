@@ -1,0 +1,133 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-2.5-flash-image-preview",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 8192,
+    "enableCodeExecution": false,
+    "enableSearchAsATool": false,
+    "responseModalities": ["IMAGE", "TEXT"],
+    "enableBrowseAsATool": false,
+    "enableAutoFunctionResponse": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "AIzaSyBBK6VPlf3ku1yGCnLQkOcLJa2fB_BsVos",
+      "role": "user",
+      "tokenCount": 27
+    }, {
+      "text": "I\u0027m sorry, but that looks like an API key or a similar credential. As a safety measure, I cannot process or store such information. Please refrain from sharing any personal or sensitive data.\n\nIf you have a request that doesn\u0027t involve sharing personal information, I\u0027d be happy to help!",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 64,
+      "parts": [{
+        "text": "I"
+      }, {
+        "text": "\u0027"
+      }, {
+        "text": "m sorry, but"
+      }, {
+        "text": " that"
+      }, {
+        "text": " looks like an"
+      }, {
+        "text": " API"
+      }, {
+        "text": " key or"
+      }, {
+        "text": " a"
+      }, {
+        "text": " similar credential"
+      }, {
+        "text": ". As"
+      }, {
+        "text": " a"
+      }, {
+        "text": " safety measure, I"
+      }, {
+        "text": " cannot process"
+      }, {
+        "text": " or store such information"
+      }, {
+        "text": ". Please"
+      }, {
+        "text": " refrain"
+      }, {
+        "text": " from sharing any personal"
+      }, {
+        "text": " or sensitive data."
+      }, {
+        "text": "\n\n"
+      }, {
+        "text": "If you have a"
+      }, {
+        "text": " request"
+      }, {
+        "text": " that doesn"
+      }, {
+        "text": "\u0027t involve sharing"
+      }, {
+        "text": " personal"
+      }, {
+        "text": " information, I\u0027"
+      }, {
+        "text": "d be happy to"
+      }, {
+        "text": " help!"
+      }]
+    }, {
+      "text": "AIzaSyBBK6VPlf3ku1yGCnLQkOcLJa2fB_BsVos",
+      "role": "user",
+      "tokenCount": 27,
+      "branchChildren": [{
+        "promptId": "prompts/1W-E8m3uHMNTiNeaeqgXAhGitySlPnQDK",
+        "displayName": "Branch of Handling Sensitive Information."
+      }]
+    }, {
+      "text": "I\u0027m sorry, but that looks like an API key or a similar credential. As a safety measure, I cannot process or store such information. Please refrain from sharing any personal or sensitive data.\n\nIf you have a request that doesn\u0027t involve sharing personal information, I\u0027d be happy to help!",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 64,
+      "parts": [{
+        "text": "I\u0027m sorry"
+      }, {
+        "text": ", but that looks"
+      }, {
+        "text": " like an API key"
+      }, {
+        "text": " or a similar credential"
+      }, {
+        "text": ". As a safety"
+      }, {
+        "text": " measure, I cannot"
+      }, {
+        "text": " process or store such"
+      }, {
+        "text": " information. Please refrain"
+      }, {
+        "text": " from sharing any personal"
+      }, {
+        "text": " or sensitive data."
+      }, {
+        "text": "\n\nIf you have"
+      }, {
+        "text": " a request that doesn"
+      }, {
+        "text": "\u0027t involve sharing"
+      }, {
+        "text": " personal information, I"
+      }, {
+        "text": "\u0027d be happy"
+      }, {
+        "text": " to help!"
+      }]
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}
